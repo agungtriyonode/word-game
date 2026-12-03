@@ -43,7 +43,7 @@ function wcDrawHUD(ctx, world) {
     ctx.fillStyle = i < world.wave - 1 ? WC_PALETTE.next : (i === world.wave - 1 ? WC_PALETTE.current : 'rgba(255,255,255,0.15)');
     ctx.fill();
   }
-  wcDrawText(ctx, 'CURRENT FLOWS ' + WC_DIR4[world.currentDir].name, x + w, 184, 14, WC_PALETTE.current, 'right');
+  wcDrawText(ctx, 'FLOWS ' + WC_DIR4[world.currentDir].name, x + w, 184, 14, WC_PALETTE.current, 'right');
 
   // The live word preview, or the last word played.
   var py = 216;

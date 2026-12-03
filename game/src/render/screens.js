@@ -54,10 +54,10 @@ function wcDrawHowTo(ctx, world) {
   wcDrawText(ctx, 'up to CATCH x2.', xs[2] + cardW / 2, cardY + 248, 15, WC_PALETTE.inkDim, 'center');
 
   wcDrawText(ctx, 'Clear 5 waves of score targets before the beacon energy dies. Words restore energy; wrong words cost 5.', WC_W / 2, 430, 16, WC_PALETTE.ink, 'center');
-  wcRoundRect(ctx, 330, 452, 300, 54, 12);
+  wcRoundRect(ctx, 280, 452, 400, 54, 12);
   ctx.fillStyle = WC_PALETTE.current;
   ctx.fill();
-  wcDrawText(ctx, 'CLICK OR PRESS SPACE TO PLAY', WC_W / 2, 480, 19, '#402a00', 'center');
+  wcDrawText(ctx, 'CLICK OR PRESS SPACE TO PLAY', WC_W / 2, 480, 17, '#402a00', 'center');
 }
 
 function wcDrawComplete(ctx, world) {
