@@ -1,0 +1,13 @@
+WORDCURRENT dictionary source note
+Source list: ENABLE (Enhanced North American Benchmark Lexicon),
+released by its maintainers into the public domain and free to use
+and distribute. Downloaded and verified locally on 2026-12-02:
+172820 entries in the full list.
+This game bundles only lowercase a-z words of length 3 to 6, with a
+small profanity blocklist removed, packed by tools/make-wordlist.mjs:
+length 3: 967 words
+length 4: 3878 words
+length 5: 8615 words
+length 6: 15221 words
+total bundled: 28681 words
+No network is used at run time: the list ships inside game/data.
